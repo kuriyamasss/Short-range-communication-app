@@ -1,0 +1,6 @@
+{
+  "name": "SecureLink",
+  "description": "A secure near-field encrypted peer-to-peer messaging and file transfer application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
